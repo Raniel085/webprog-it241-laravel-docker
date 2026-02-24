@@ -1,0 +1,7 @@
+#!/usr/bin/env php
+<?php
+
+require_once __DIR__ . '/vendor/autoload.php';
+
+// This is a placeholder artisan file
+// In production, this would be generated or copied by Laravel

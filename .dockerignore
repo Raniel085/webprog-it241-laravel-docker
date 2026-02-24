@@ -1,0 +1,16 @@
+.git
+.gitignore
+.github
+.gitattributes
+node_modules
+npm-debug.log
+.env.example
+.editorconfig
+/bootstrap/cache/*
+!/bootstrap/cache/.gitkeep
+/storage/logs/*
+!/storage/logs/.gitkeep
+/storage/app/*
+!/storage/app/.gitkeep
+phpunit.xml
+.phpunit.result.cache
